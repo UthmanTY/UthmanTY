@@ -1,63 +1,61 @@
 # Hi, I'm Uthman Yishawu 👋
 
-I'm a Computer Science graduate with professional experience in Functional Consulting and Database Administration.
+I'm a Computer Science graduate with professional experience in Functional Consulting and Database Administration. I'm currently developing my Python programming and AI Engineering skills through hands-on projects, with an interest in building practical software solutions.
 
-My professional background includes enterprise business solutions, Microsoft Dynamics 365, SQL, and Oracle Database administration.
+My background combines business process consulting, database management, and software development. I enjoy solving problems, learning new technologies, and applying technical knowledge to real-world challenges.
 
-I'm currently developing my skills in Python programming and AI Engineering, with a focus on building practical applications and solving real-world problems through technology.
+## Technical Skills
 
-## Technical Experience and Tools
-
-- **Programming:** Python (actively developing)
-- **Databases:** SQL, Oracle Database 19c
-- **Enterprise Applications:** Microsoft Dynamics 365
-- **Python Development:** Pydantic, pytest
-- **Version Control:** Git and GitHub
+- **Programming:** Python, SQL
+- **Databases:** Oracle Database 19c
+- **Business Applications:** Microsoft Dynamics 365
+- **Python Tools & Libraries:** Pydantic, pytest
+- **Development Tools:** Git, GitHub
 
 ## Professional Experience
 
-### Functional Consultant – Codeware
-**February 2023 – September 2024**
+### Functional Consultant — Codeware
+*February 2023 – September 2024*
 
-- Worked with Microsoft Dynamics 365 solutions to support business processes and sales lifecycle operations.
-- Supported organisations across Oil & Gas, Logistics, Healthcare, and Government sectors.
-- Provided functional guidance and support for business software solutions.
+- Worked with Microsoft Dynamics 365 to support business processes and sales lifecycle operations.
+- Provided functional guidance and supported business application users.
+- Gained experience working with organisations across Oil & Gas, Logistics, Healthcare, and Government sectors.
 - Delivered Data Analytics training to National Youth Service Corps (NYSC) members.
 
-### Database Administrator Intern – Bluechip Technologies
-**October 2024 – March 2025 | Lagos, Nigeria**
+### Database Administrator Intern — Bluechip Technologies
+*October 2024 – March 2025 | Lagos, Nigeria*
 
-- Created and managed database users, roles, and privileges to strengthen database security and prevent unauthorised access.
-- Optimised SQL queries to improve database performance.
-- Configured Oracle Data Guard to support database disaster recovery and failover operations.
-- Installed and configured Oracle Database 19c on Linux and Windows environments.
+- Worked with Oracle Database 19c in Linux and Windows environments.
+- Assisted with database user, role, and privilege management.
+- Gained practical experience in SQL query optimisation and Oracle Data Guard.
+- Developed an understanding of database administration and data management practices.
 
-## Featured Projects
+## Featured Project
 
 ### FinGuard AI
 
 A Python-based financial ledger application for modelling accounts, validating transactions, and managing account balances.
 
-**Key concepts demonstrated:**
-- Data modelling and validation using Pydantic.
-- Financial calculations using Decimal.
-- Transaction processing and exception handling.
-- Automated testing with pytest.
+**Key concepts and technologies:**
+- Python and Pydantic for data modelling and validation.
+- Decimal for accurate financial calculations.
+- Exception handling for transaction validation.
+- pytest for automated testing.
 
-[View Repository](https://github.com/UthmanTY/fin_guard_ai)
+[View FinGuard AI](https://github.com/UthmanTY/fin_guard_ai)
 
 ## Education
 
-**B.Sc. Computer Science**  
+**Bachelor of Science (B.Sc.) in Computer Science**  
 Lagos State University (LASU)  
 2016 – 2022
 
 ## Current Focus
 
-- Strengthening Python programming and software engineering skills.
-- Developing practical AI Engineering competencies.
-- Building projects that demonstrate problem-solving and technical ability.
-- Preparing for opportunities in AI Engineering and related technology roles.
+- Strengthening Python programming and problem-solving skills.
+- Building practical Python applications.
+- Developing foundational knowledge and practical skills in AI Engineering.
+- Improving software development and testing practices.
 
 ## Connect With Me
 
