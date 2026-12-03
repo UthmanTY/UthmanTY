@@ -15,7 +15,7 @@ My background combines business process consulting, database management, and sof
 ## Professional Experience
 
 ### Functional Consultant — Codeware
-*February 2023 – September 2024*
+*November 2022 – September 2024*
 
 - Worked with Microsoft Dynamics 365 to support business processes and sales lifecycle operations.
 - Provided functional guidance and supported business application users.
